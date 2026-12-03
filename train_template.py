@@ -1,6 +1,6 @@
 import torch
 from data_loading import load_data
-from basic_multihead_transformer import MultiheadAttentionNN
+from models.basic_multihead_transformer import MultiheadAttentionNN
 import torch.optim as optim
 
 #The purpose of this file was to organize the training loop before I moved it 
